@@ -1,0 +1,7 @@
+{
+  "feeds": [
+    {"name": "Soompi", "url": "https://www.soompi.com/feed"},
+    {"name": "Variety", "url": "https://variety.com/feed/"}
+  ],
+  "keywords": ["K-drama", "K-pop", "Korean", "drama", "BLACKPINK", "BABYMONSTER", "TREASURE"]
+}
